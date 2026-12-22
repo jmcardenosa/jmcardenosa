@@ -1,10 +1,7 @@
-<!-- Cabecera con efecto ola sutil (tema Wave Surfer) -->
-<!-- Cabecera con efecto ola -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,50:16365D,100:1F5A99&height=180&section=header&text=Juan%20Manuel%20Carde%C3%B1osa%20Borrego&fontSize=36&fontColor=ffffff&fontAlignY=38" width="100%" alt="Header" />
 </p>
 
-<!-- Subtítulo animado minimalista -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Ph.D.+Student+in+Artificial+Intelligence;AYRNA+Research+Group+%C2%B7+Universidad+de+C%C3%B3rdoba" alt="Typing SVG" />
 </p>
